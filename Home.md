@@ -9,6 +9,12 @@
 - 이다솔
 - 이석원
 
+# 개인일지 제목 작성형식
+
+[내이름]_[제목]_년_월_일_번호
+
+예 : 이석원_openAPI사용해보기_2019_03_23_1
+
 [팀 회의록](https://docs.google.com/document/d/1dqH_avLPKijaIGF36UY-otLt8dO0V0lOBiFt8twZYUE/edit?usp=sharing)
 
 [프로젝트 계획서](https://docs.google.com/document/d/1UAczFnGvVoS7IHUVxJUBh49ag1hs4kruAyUTRkDmdEE/edit?usp=sharing)
