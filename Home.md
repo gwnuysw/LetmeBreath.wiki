@@ -10,3 +10,9 @@
 - 이석원
 
 [팀 회의록](https://docs.google.com/document/d/1dqH_avLPKijaIGF36UY-otLt8dO0V0lOBiFt8twZYUE/edit?usp=sharing)
+
+[프로젝트 계획서](https://docs.google.com/document/d/1UAczFnGvVoS7IHUVxJUBh49ag1hs4kruAyUTRkDmdEE/edit?usp=sharing)
+
+[지도교수 면담기록](https://docs.google.com/document/d/1oV2kVUlZM1v9lGutdXHLvQI6EJsYT7cAeNKOuar2tdQ/edit?usp=sharing)
+
+[호흡량 계산하기](https://docs.google.com/document/d/14yuzPQzsyoUP8fSQ5HeORyHM-SHcQV5LASffH_ZTOFY/edit?usp=sharing)
