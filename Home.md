@@ -22,3 +22,5 @@
 [지도교수 면담기록](https://docs.google.com/document/d/1oV2kVUlZM1v9lGutdXHLvQI6EJsYT7cAeNKOuar2tdQ/edit?usp=sharing)
 
 [호흡량 계산하기](https://docs.google.com/document/d/14yuzPQzsyoUP8fSQ5HeORyHM-SHcQV5LASffH_ZTOFY/edit?usp=sharing)
+
+[개인일지](https://docs.google.com/document/d/1R1OmDShD0oJhPyQRs7LzP8YJu_TMfv47u1kdQEeB59Y/edit?usp=sharing)
